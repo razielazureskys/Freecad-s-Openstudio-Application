@@ -1,0 +1,6 @@
+{
+  "name": "OpenStudioBEM Workbench Studio",
+  "description": "Interactive explorer and code inspector for a 100% Python FreeCAD OpenStudio-style building energy modeling (BEM) workbench, featuring directory tree visualization, module code inspection, B-Rep concept mapping, and export schema selection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
